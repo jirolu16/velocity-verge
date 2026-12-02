@@ -1,0 +1,5 @@
+node_modules/
+smoke-*.png
+out/
+out2/
+node_modules
